@@ -1,36 +1,36 @@
 [[gmmlib]]
 arch = "i686"
-git-tree-sha1 = "87ce22d80fb5379d96fbe2db4bd45435e36bdf14"
+git-tree-sha1 = "0da4f764fd5bb3f460bab53fe5a3bfe2a25d1c1c"
 libc = "glibc"
 os = "linux"
 
     [[gmmlib.download]]
-    sha256 = "74d60fb4a3b6783bebc60a7ec83a79be51a8db3ea48e8e920cd86dc0a68a35c9"
-    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.0+0/gmmlib.v22.10.0.i686-linux-gnu.tar.gz"
+    sha256 = "e7ca499ebe0bd880dfba9dff7e88b70ffc3850c9ff1fc479317e555c236a1429"
+    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.i686-linux-gnu.tar.gz"
 [[gmmlib]]
 arch = "i686"
-git-tree-sha1 = "65b548ff1098d4fbe1a449a39c5ed0bf1b155120"
+git-tree-sha1 = "9c14e8322fe252628bb94e2659a46b5289940940"
 libc = "musl"
 os = "linux"
 
     [[gmmlib.download]]
-    sha256 = "ac41450d2b02c6bc2b5dfce7e130d975caf435621dec03c8cdbc1801bc8fbea8"
-    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.0+0/gmmlib.v22.10.0.i686-linux-musl.tar.gz"
+    sha256 = "8ab20ceb3e57bcfb55019f9a530ce31dfb60d8b6dd06217ca96709dfce13f955"
+    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.i686-linux-musl.tar.gz"
 [[gmmlib]]
 arch = "x86_64"
-git-tree-sha1 = "c3564c6aefd80242de6db4bcb6fc1c0fc014f6d2"
+git-tree-sha1 = "9283c4f3385ae8953bccd928c093ea98dc26a625"
 libc = "glibc"
 os = "linux"
 
     [[gmmlib.download]]
-    sha256 = "c04b219c91466e4aa436be0697fbf2f414b978aea0242fb656475090517c6232"
-    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.0+0/gmmlib.v22.10.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "110f6bf2047dc1ccf091b154606f12733fd02e6adf701c207ea292cf96362cf9"
+    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.x86_64-linux-gnu.tar.gz"
 [[gmmlib]]
 arch = "x86_64"
-git-tree-sha1 = "7e9d25526bdf31e76b293288daf4c0a2d5af6013"
+git-tree-sha1 = "8fc639775c41c31515c07b9c218dead322ad76de"
 libc = "musl"
 os = "linux"
 
     [[gmmlib.download]]
-    sha256 = "c752c74bd06da49b7050fe1e5c22d9402e806963fc6276f516457ce5368d075a"
-    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.0+0/gmmlib.v22.10.0.x86_64-linux-musl.tar.gz"
+    sha256 = "fe035595a2334245f3a160708e1e0c654077baa6b185783b0d5e59f8a0b3586d"
+    url = "https://github.com/JuliaBinaryWrappers/gmmlib_jll.jl/releases/download/gmmlib-v22.10.2+0/gmmlib.v22.10.2.x86_64-linux-musl.tar.gz"
